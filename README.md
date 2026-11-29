@@ -1,11 +1,14 @@
 # updraft-project
 
 Code base, documentation, and knowledge base of project Updraft.
+
 This project serves as a proof of concept for developing and planning the implementation of a highly available, centrally configured infrastructure, as well as for acquiring the necessary foundational knowledge.
 
 ## Network plan
-Network to be used: 172.22.33.0/24
+Network: 172.22.33.0/24
+
 DHCP-Pool: 172.22.33.200-249
+
 Gateway: 172.22.33.254
 
 | Device | Address |

@@ -25,10 +25,14 @@ allow-hotplug eth0
 iface eth0 inet dhcp
 
 # The internal interface
-auto eth1
+allow-hotplug eth1
 iface eth1 inet static
-    address 192.168.33.10
+    address 172.22.33.1/24
+    gateway 172.22.33.254
+    dns-nameservers 1.1.1.1
 ```
+
+To apply changes: ``systemctl restart networking``
 
 # Saltstack
 

@@ -2,16 +2,26 @@
 
 1. Clone the VM in Proxmox and open the terminal
 
-2. rename the host - ``sudo hostnamectl hostname [hostname]``  
+2. Regenerate ssh-host-keys
+```sh
+# generate keys
+sudo ssh-keygen -A
 
-3. edit ``\etc\hosts`` file and update localhost references
+# start ssh server
+sudo systemctl start ssh
+sudo systemctl status ssh
+```
+
+3. rename the host - ``sudo hostnamectl hostname [hostname]``  
+
+4. edit ``\etc\hosts`` file and update localhost references
 ```
 ...
 127.0.1.1	server.domain server
 ...
 ```
 
-4. update network configuration in ``/etc/network/interfaces`
+5. update network configuration in ``/etc/network/interfaces`
 ```
 iface eth1 inet static
     address 172.22.33.1/24

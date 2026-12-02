@@ -1,6 +1,6 @@
 /var/www/html/index.html:
     file.managed:
-        - source: salt://apache/files/web-html.html
+        - source: salt://web/html/web-html.html
         - template: jinja
         - user: root
         - group: root

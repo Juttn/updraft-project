@@ -1,16 +1,20 @@
 # define state assignments here
 base:
   'G@topenv:base':
+    - match: compound
     - common
 
 testJ:
   'G@topenv:testJ':
+    - match: compound
     - common
 
 testL:
   'G@topenv:testL':
+    - match: compound
     - common
 
 testF:
   'G@topenv:testF':
+    - match: compound
     - common

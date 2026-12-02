@@ -3,7 +3,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>VoluMetrics</title>
+	<title>{{ grains['fqdn'] }}</title>
 	<style>
 		:root {
 			color-scheme: dark;
@@ -82,7 +82,7 @@
 </head>
 <body>
 	<header>
-		<div class="logo">VoluMetrics</div>
+		<div class="logo">VeloMetrics</div>
 		<nav aria-label="Hauptnavigation">
 			<a href="#marken">Unsere Autos</a>
 			<a href="#wir">Kontaktformular</a>
@@ -96,7 +96,7 @@
 			<a class="button" href="#marken">Unsere Übersicht&nbsp; →</a>
 		</section>
 		<section class="art" aria-labelledby="server-title">
-			<h2 id="server-title">Antwortende VM: <span>{{ grains['id'] }}</span></h2>
+			<h2 id="server-title">Antwortende VM: <span>{{ grains['host'] }}</span></h2>
 			<table>
 				<thead>
 					<tr>

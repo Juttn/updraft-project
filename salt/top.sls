@@ -4,6 +4,9 @@ base:
     - match: compound
     - common
 
+  'web*':
+    - web
+
 testJ:
   'G@topenv:testJ':
     - match: compound

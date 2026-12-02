@@ -5,7 +5,7 @@ base:
     - common
 
   'web*':
-    - apache
+    - webserver
 
 testJ:
   'G@topenv:testJ':

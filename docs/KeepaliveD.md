@@ -39,7 +39,4 @@ vrrp_instance VI_1 {
     virtual_ipaddress {
         172.22.33.22/24
     }
-
-}
-
 }

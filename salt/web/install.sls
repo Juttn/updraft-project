@@ -1,3 +1,3 @@
 apache2:
     pkg.installed:
-        - name: {{pillar[apache][package]}}
+        - name: {{pillar['apache']['package']}}

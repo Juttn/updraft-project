@@ -1,4 +1,4 @@
 include:
     - web.install
-    - web.service
-    - web.website
+    - web.services
+    - web.webseite

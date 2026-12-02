@@ -4,10 +4,13 @@ base:
     - common
 
 testJ:
-  'G@topenv:testJ'
+  'G@topenv:testJ':
+    - common
 
 testL:
-  'G@topenv:testL'
+  'G@topenv:testL':
+    - common
 
 testF:
-  'G@topenv:testF'
+  'G@topenv:testF':
+    - common

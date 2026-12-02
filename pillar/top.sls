@@ -2,3 +2,7 @@
 base:
   '*':
     - common
+
+testJ:
+  'test01*':
+    - common

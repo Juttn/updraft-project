@@ -96,7 +96,7 @@
 			<a class="button" href="#marken">Unsere Übersicht&nbsp; →</a>
 		</section>
 		<section class="art" aria-labelledby="server-title">
-			<h2 id="server-title">Antwortende VM: <span>{{ grains['host'] }}  {{ grains['ip4_interfaces']['ens18']}}</span></h2>
+			<h2 id="server-title">Antwortende VM: <span>{{ grains['host'] }}  {{ grains['ip4_interfaces']['ens18'][0]}}</span></h2>
 			<table>
 				<thead>
 					<tr>

@@ -4,6 +4,9 @@ base:
     - match: compound
     - common
 
+  'web*':
+    - apache
+
 testJ:
   'G@topenv:testJ':
     - match: compound
@@ -13,6 +16,7 @@ testL:
   'G@topenv:testL':
     - match: compound
     - common
+    - webserver
 
 testF:
   'G@topenv:testF':

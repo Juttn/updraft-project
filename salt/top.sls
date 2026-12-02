@@ -13,6 +13,7 @@ testL:
   'G@topenv:testL':
     - match: compound
     - common
+    - web
 
 testF:
   'G@topenv:testF':

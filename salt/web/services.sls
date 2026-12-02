@@ -1,4 +1,4 @@
-apache2:
+apache2_service:
     service.running:
         - name: {{pillar['apache']['service']}}
         - enable: true

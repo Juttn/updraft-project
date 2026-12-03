@@ -9,21 +9,21 @@ incoming:
 recursor:
   extended_resolution_errors: true
   forward_zones:
-    {% for z in pillar['recursor']['zones'] %}
+    {%- for z in pillar['recursor']['zones'] %}
     - zone: {{ z.zone }}
       forwarders:
-        {% for f in z.forwarders %}
+        {%- for f in z.forwarders %}
         - {{ f }}
-        {% endfor %}
-    {% endfor %}
+        {%- endfor %}
+    {%- endfor %}
   forward_zones_recurse:
-    {% for zr in pillar['recursor']['zones_recurse'] %}
+    {%- for zr in pillar['recursor']['zones_recurse'] %}
     - zone: {{ zr.zone }}
       forwarders:
-        {% for f in zr.forwarders %}
+        {%- for f in zr.forwarders %}
         - {{ f }}
-        {% endfor %}
-    {% endfor %}
+        {%- endfor %}
+    {%- endfor %}
 outgoing:
   source_address:
     - 0.0.0.0

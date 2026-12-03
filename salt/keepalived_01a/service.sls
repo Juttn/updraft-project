@@ -4,4 +4,4 @@ keepalived_01a_service:
         - enable: true
         - reload: true
         - watch:
-            - file: /etc/keepalived/keepalived.conf
+            - file: /etc/keepalived/keepalived_01a.conf

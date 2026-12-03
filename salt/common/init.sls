@@ -16,3 +16,12 @@ append_global_aliases:
         alias {{ a.alias }}='{{ a.cmd }}'
         {% endfor %}
     - append_if_not_found: True
+
+motd_saltstack_banner:
+  file.managed:
+    - name: '/etc/update-motd.d/01-saltbanner'
+    - user: root
+    - group: root
+    - mode: 644
+    - source: salt://common/files/01-saltbanner.j2
+    - template: jinja

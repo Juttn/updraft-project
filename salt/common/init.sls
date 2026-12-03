@@ -22,6 +22,6 @@ motd_saltstack_banner:
     - name: '/etc/update-motd.d/01-saltbanner'
     - user: root
     - group: root
-    - mode: 644
+    - mode: 755
     - source: salt://common/files/01-saltbanner.j2
     - template: jinja

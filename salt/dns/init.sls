@@ -1,4 +1,5 @@
 include:
+  - dns.dns_server
   - dns.recursor
 
 install_powerdns_pkgs:

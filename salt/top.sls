@@ -22,3 +22,4 @@ testF:
   'G@topenv:testF':
     - match: compound
     - common
+    - dns

@@ -3,16 +3,16 @@
 {{o.option}}={{o.val}}
 {%- endfor %}
 
-{{ if grains['subrole'] == 'primary' -}}
+{% if grains['subrole'] == 'primary' -%}
 ### primary configuration ###
 {%- for o in pillar['dns']['primary'] %}
 {{o.option}}={{o.val}}
 {%- endfor %}
-{{ endif }}
+{% endif %}
 
-{{ if grains['subrole'] == 'secondary' }}
+{% if grains['subrole'] == 'secondary' %}
 ### secondary configuration ###
 {%- for o in pillar['dns']['secondary'] %}
 {{o.option}}={{o.val}}
 {%- endfor %}
-{{ endif }}
+{% endif %}

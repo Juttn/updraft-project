@@ -4,6 +4,10 @@ base:
     - match: compound
     - common
 
+  'G@role:dns':
+    - match: compound
+    - dns
+
   'web*':
     - webserver
 
@@ -11,6 +15,10 @@ testJ:
   'G@topenv:testJ':
     - match: compound
     - common
+
+  'G@role:dns':
+    - match: compound
+    - dns
 
 testL:
   'G@topenv:testL':

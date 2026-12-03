@@ -3,4 +3,4 @@ include:
 
 install_powerdns_pkgs:
   pkg.install:
-    pkgs: pillar['dns_pkg']
+    pkgs: pillar['dns']['pkgs']

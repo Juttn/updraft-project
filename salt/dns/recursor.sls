@@ -13,5 +13,7 @@ powerdns_recursor_config:
     - mode: 644
     - source: salt://dns/files/recursor.conf.j2
     - template: jinja
+    - require:
+      - install_powerdns_pkgs
     - watch_in:
       - service: powerdns_recursor_running

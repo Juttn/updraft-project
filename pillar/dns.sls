@@ -1,3 +1,4 @@
+{% set dns_network = '172.22.33.0/24' %}
 dns:
   pkgs:
     - pdns-server
@@ -31,27 +32,27 @@ dns:
       val: yes
     - option: secondary 
       val: no
-    # allow-axfr-ips Allow zonetransfers only to these subnets
+    # Allow zonetransfers only to these subnets
     - option: allow-axfr-ips
-      val: 172.22.33.0/24
-    # only-notify Only send AXFR NOTIFY to these IP addresses or netmasks
+      val: {{ dns_network }}
+    # Only send AXFR NOTIFY to these IP addresses or netmasks
     - option: only-notify 
-      val: 172.22.33.0/24
-    # webserver Start a webserver for monitoring (api=yes also enables the HTTP listener)
+      val: {{ dns_network }}
+    # Start a webserver for monitoring (api=yes also enables the HTTP listener)
     - option: webserver 
       val: yes
     - option: webserver-address 
-      val: 172.22.33.1
-    # webserver-allow-from Webserver/API access is only allowed from these subnets
+      val: {{ grains['ip4'][1] }}
+    # Webserver/API access is only allowed from these subnets
     - option: webserver-allow-from 
-      val: 172.22.33.0/24
-    # webserver-password Password required for accessing the webserver
+      val: {{ dns_network }}
+    # Password required for accessing the webserver
     - option: webserver-password 
       val: updraftdns
-    # api Enable/disable the REST API (including HTTP listener)
+    # Enable/disable the REST API (including HTTP listener)
     - option: api 
       val: yes
-    # api-key Static pre-shared authentication key for access to the REST API
+    # Static pre-shared authentication key for access to the REST API
     - option: api-key 
       val: superdupermegakey
 
@@ -60,9 +61,9 @@ dns:
       val: no
     - option: secondary 
       val: yes
-    # allow-notify-from Allow AXFR NOTIFY from these IP ranges. If empty, drop all incoming notifies.
+    # Allow AXFR NOTIFY from these IP ranges. If empty, drop all incoming notifies.
     - option: allow-notify-from
-      val: 172.22.33.0/24
+      val: {{ dns_network }}
 
 
 recursor:

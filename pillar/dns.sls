@@ -11,7 +11,7 @@ dns:
       val: 'lmdb'
     - option: 'lmdb-filename'
       val: '/var/lib/powerdns/pdns.lmdb'
-    - option: 'lmdb-syncmode'
+    - option: 'lmdb-sync-mode'
       val: 'sync'
     - option: 'lmdb-lightning-stream'
       val: 'no'

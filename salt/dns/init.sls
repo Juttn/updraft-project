@@ -3,7 +3,7 @@ include:
 
 install_powerdns_pkgs:
   pkg.install:
-    pkgs:
+    - pkgs:
       {% for p in pillar['dns']['pkgs'] %}
       - {{ p }}
       {% endfor %}

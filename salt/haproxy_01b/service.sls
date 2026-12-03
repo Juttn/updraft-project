@@ -1,7 +1,7 @@
 haproxy_01b_service:
     service.running:
-        - name: {{pillar['haproxy']['service']}}
+        - name: haproxy
         - enable: true
         - reload: true
         - watch:
-            - file: /etc/haproxy/haproxy.cfg
+            - file: haproxy_01b_config

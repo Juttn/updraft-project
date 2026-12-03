@@ -1,4 +1,4 @@
-/etc/haproxy/haproxy_01b.cfg:
+haproxy_01b_config:
     file.managed:
         - name: /etc/haproxy/haproxy.cfg
         - source: salt://haproxy_01b/files/haproxy_01b.cfg

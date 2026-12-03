@@ -4,4 +4,4 @@ haproxy_01a_service:
         - enable: true
         - reload: true
         - watch:
-            - file: /etc/haproxy/haproxy.cfg
+            - file: haproxy_01a_config

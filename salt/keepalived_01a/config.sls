@@ -1,4 +1,4 @@
-/etc/keepalived/keepalived.conf:
+keepalived_01a_config:
     file.managed:
         - name: /etc/keepalived/keepalived.conf
         - source: salt://keepalived_01a/files/keepalived_01a.conf

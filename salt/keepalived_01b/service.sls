@@ -1,7 +1,7 @@
 keepalived_01b_service:
     service.running:
-        - name: {{pillar['keepalived']['service']}}
+        - name: keepalived
         - enable: true
         - reload: true
         - watch:
-            - file: /etc/keepalived/keepalived.conf
+            - file: keepalived_01b_config

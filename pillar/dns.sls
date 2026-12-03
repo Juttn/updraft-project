@@ -42,7 +42,7 @@ dns:
     - option: webserver 
       val: yes
     - option: webserver-address 
-      val: {{ grains['ip4'][1] }}
+      val: {{ grains['ipv4'][1] }}
     # Webserver/API access is only allowed from these subnets
     - option: webserver-allow-from 
       val: {{ dns_network }}

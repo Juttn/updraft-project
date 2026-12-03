@@ -1,6 +1,6 @@
 keepalived_01a_service:
     service.running:
-        - name: {{pillar['keepalived']['service']}}
+        - name: keepalived
         - enable: true
         - reload: true
         - watch:

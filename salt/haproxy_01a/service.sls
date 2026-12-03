@@ -1,6 +1,6 @@
 haproxy_01a_service:
     service.running:
-        - name: {{pillar['haproxy']['service']}}
+        - name: haproxy
         - enable: true
         - reload: true
         - watch:

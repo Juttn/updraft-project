@@ -22,3 +22,5 @@ testF:
   'G@topenv:testF':
     - match: compound
     - common
+    - haproxy_01a
+    - keepalived_01a

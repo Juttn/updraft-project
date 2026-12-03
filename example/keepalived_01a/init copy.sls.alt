@@ -1,0 +1,22 @@
+keepalived_01a_pkg:
+  pkg.installed:
+    - name: keepalived
+
+keepalived_01a_config:
+  file.managed:
+    - name: /etc/keepalived/keepalived.conf
+    - source: salt://keepalived_01a/files/keepalived_01a.conf
+    - user: root
+    - group: root
+    - mode: '0644'
+    - check_cmd: keepalived -t -f
+    - require:
+      - pkg: keepalived_01a_pkg
+
+keepalived_01a_service:
+  service.running:
+    - name: keepalived
+    - enable: True
+    - reload: True
+    - watch:
+      - file: keepalived_01a_config

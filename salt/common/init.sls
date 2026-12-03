@@ -1,6 +1,3 @@
-include:
-  - networking
-
 install_common_pkgs:
   pkg.installed:
     - pkgs:

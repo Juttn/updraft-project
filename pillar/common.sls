@@ -11,3 +11,6 @@ common_aliases:
     cmd: 'ls -al'
   - alias: 'lsl'
     cmd: 'ls -l'
+
+common_dns: '1.1.1.1'
+common_domain: 'updraft.veloc'

@@ -1,0 +1,18 @@
+### general configuration ###
+{%- for o in pillar['dns']['general'] %}
+{{o.option}}={{o.val}}
+{%- endfor %}
+
+{{ if grains['subrole'] == 'primary' -}}
+### primary configuration ###
+{%- for o in pillar['dns']['primary'] %}
+{{o.option}}={{o.val}}
+{%- endfor %}
+{{ endif }}
+
+{{ if grains['subrole'] == 'secondary' }}
+### secondary configuration ###
+{%- for o in pillar['dns']['secondary'] %}
+{{o.option}}={{o.val}}
+{%- endfor %}
+{{ endif }}

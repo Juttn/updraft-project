@@ -7,6 +7,14 @@ base:
   'web*':
     - web
 
+  'balancer01a*':
+    - haproxy_01a
+    - keepalived_01a
+
+  'balancer01b*':
+    - haproxy_01b
+    - keepalived_01b
+
 testJ:
   'G@topenv:testJ':
     - match: compound

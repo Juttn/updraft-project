@@ -4,7 +4,7 @@ base:
     - match: compound
     - common
 
-  'G@role:dns and G@topenv:base':
+  'dns*':
     - match: compound
     - dns
 
@@ -15,9 +15,6 @@ testJ:
   'G@topenv:testJ':
     - match: compound
     - common
-
-  'G@role:dns and G@topenv:testJ':
-    - match: compound
     - dns
 
 testL:
